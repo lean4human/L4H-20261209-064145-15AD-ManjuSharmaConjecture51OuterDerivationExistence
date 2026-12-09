@@ -24,6 +24,30 @@
           "value": "这两种情形刻画了哪些分圆整数环上的扭曲自同态必然给出非平凡的外导子商模。"
         }
       },
+      "review": {
+        "boundary_cases": "The first branch is empty at r = 1, and the second branch includes e₁ = r. In any instance, 0 < v−u < n precludes an order-one quotient of the root images.",
+        "correspondence": {
+          "conclusion": "For each admissible pair of twists, either listed valuation condition gives a derivation outside the submodule of inner derivations.",
+          "correspondence": "The primitive root lifts to the full integer ring, where it generates the integral power basis. A non-inner witness is precisely a representative of a nonzero quotient class.",
+          "definitions": "Definition 2.1 specifies integer linearity, the twisted product rule and the integral multiplier. Remark 2.6 identifies the resulting non-inner maps with representatives of nonzero outer classes.",
+          "hypotheses": "Page 30 inherits the n = 2^r p cyclotomic setting and positive exact factorization from §4 and Conjecture 4.1 on page 12, with r positive and p an odd prime.",
+          "reviewer": "site-review-ZqxxWVUjt00lUCd7SbdT7ARpL25PDA7jaQrcTT6kvMU",
+          "scope": "The target comprises the strict-inclusion assertions in Conjecture 5.1(i) and (ii). The paper also states per-derivation adjugate criteria and a separate equality in clause (iii).",
+          "source_statement": "Praveen Manju and Rajendra Kumar Sharma, Twisted Derivations in Algebraic Number Fields, arXiv:2412.03507v2, Conjecture 5.1(i)–(ii), page 30, both strict inclusions introduced by In particular."
+        },
+        "dependencies": "The target uses Mathlib's number field and primitive root constructions, integer linear maps and integer algebra maps. The proof uses the integral power basis, exact root order, and the prime-power nonunit calculation.",
+        "domains": "The field is cyclotomic over ℚ and the maps and inner multiplier belong to its integral ring. The exponent data are natural numbers, with positive conductor parameters and cofactor as specified.",
+        "evidence": {
+          "audit_sha256": "6299705b396c30d7a753e4964145d9e3d67b19991dffdc3cc8efbc8cb32612a6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ccb227c5996de808f7d560a8e5a8fb8e2d1c60c851353aa09ba4e7e759c11744"
+        },
+        "nonvacuity": "The reduced exponent pair (1,7) at n = 12 realizes (i), and (1,5) at n = 6 realizes (ii). Both specify distinct cyclotomic automorphisms of the full integer ring.",
+        "preparer": "site-publication-a28a1671415c6e132b757f66d3c82fac83b7f20d",
+        "reviewer": "site-review-ZqxxWVUjt00lUCd7SbdT7ARpL25PDA7jaQrcTT6kvMU",
+        "source_sha256": "5520a39cf20b0cd995ad12642d3eb36590b5ab6505c70b7c02ce515f5872af5d",
+        "target_digest": "8fd9bf9e159d897c1c9ec9d822c4aeeb31c480d8b8312f639a7e77c50b843229"
+      },
       "source": {
         "authors": [
           "Praveen Manju",
@@ -35,7 +59,7 @@
         "revision": "a28a1671415c6e132b757f66d3c82fac83b7f20d",
         "sha256": "5520a39cf20b0cd995ad12642d3eb36590b5ab6505c70b7c02ce515f5872af5d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8fd9bf9e159d897c1c9ec9d822c4aeeb31c480d8b8312f639a7e77c50b843229"
     }
   }
